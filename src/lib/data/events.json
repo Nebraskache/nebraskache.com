@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-11-29T08:26:55.852Z",
+  "updatedAt": "2026-12-02T08:25:14.321Z",
   "events": [
-    {
-      "gcCode": "GCBYRCQ",
-      "name": "Lunch For a Little Cache Redux #64",
-      "date": "2026-11-05T11:45:00.000Z",
-      "startTime": "2026-11-05T11:45:00.000Z",
-      "endTime": "2026-11-05T13:00:00.000Z",
-      "lat": 40.756917,
-      "lon": -96.653167,
-      "type": "Event Cache",
-      "placedBy": "starsharon and peteach!",
-      "placedByAccount": "starsharon + Hubbie",
-      "url": "https://coord.info/GCBYRCQ",
-      "state": "Nebraska",
-      "city": "Lincoln"
-    },
     {
       "gcCode": "GCBYPYW",
       "name": "Diners and Dives #95",
@@ -45,21 +30,6 @@
       "url": "https://coord.info/GCBZ7XM",
       "state": "Nebraska",
       "city": "Grand Island"
-    },
-    {
-      "gcCode": "GCBZR6J",
-      "name": "Let's EAT! CLIII (153) - Thank a Vet this month!",
-      "date": "2026-11-18T17:45:00.000Z",
-      "startTime": "2026-11-18T17:45:00.000Z",
-      "endTime": "2026-11-18T19:45:00.000Z",
-      "lat": 40.7862,
-      "lon": -96.653183,
-      "type": "Event Cache",
-      "placedBy": "LadyGunslinger",
-      "placedByAccount": "LadyGunslinger",
-      "url": "https://coord.info/GCBZR6J",
-      "state": "Nebraska",
-      "city": "Lincoln"
     },
     {
       "gcCode": "GCC0D6H",
@@ -180,6 +150,21 @@
       "url": "https://coord.info/GCC0ZB1",
       "state": "Nebraska",
       "city": "Omaha"
+    },
+    {
+      "gcCode": "GCC1160",
+      "name": "Let's EAT! CLIV (154) - Old Man Winter",
+      "date": "2026-12-16T17:45:00.000Z",
+      "startTime": "2026-12-16T17:45:00.000Z",
+      "endTime": "2026-12-16T19:45:00.000Z",
+      "lat": 40.7862,
+      "lon": -96.653183,
+      "type": "Event Cache",
+      "placedBy": "LadyGunslinger",
+      "placedByAccount": "LadyGunslinger",
+      "url": "https://coord.info/GCC1160",
+      "state": "Nebraska",
+      "city": "Lincoln"
     },
     {
       "gcCode": "GCBZGVM",
