@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:24:23.877Z",
+  "updatedAt": "2026-12-07T08:25:28.051Z",
   "events": [
     {
       "gcCode": "GCBYPYW",
@@ -163,6 +163,21 @@
       "placedBy": "LadyGunslinger",
       "placedByAccount": "LadyGunslinger",
       "url": "https://coord.info/GCC1160",
+      "state": "Nebraska",
+      "city": "Lincoln"
+    },
+    {
+      "gcCode": "GCC16WV",
+      "name": "Lunch For A Little Cache Redux #66",
+      "date": "2027-01-07T11:45:00.000Z",
+      "startTime": "2027-01-07T11:45:00.000Z",
+      "endTime": "2027-01-07T13:00:00.000Z",
+      "lat": 40.756917,
+      "lon": -96.653167,
+      "type": "Event Cache",
+      "placedBy": "starsharon and peteach!",
+      "placedByAccount": "starsharon + Hubbie",
+      "url": "https://coord.info/GCC16WV",
       "state": "Nebraska",
       "city": "Lincoln"
     },
