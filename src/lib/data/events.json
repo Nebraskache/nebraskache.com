@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:25:28.051Z",
+  "updatedAt": "2026-12-09T08:24:34.606Z",
   "events": [
     {
       "gcCode": "GCBYPYW",
@@ -165,6 +165,21 @@
       "url": "https://coord.info/GCC1160",
       "state": "Nebraska",
       "city": "Lincoln"
+    },
+    {
+      "gcCode": "GCC18T1",
+      "name": "Cache Before the Chaos!",
+      "date": "2026-12-21T17:30:00.000Z",
+      "startTime": "2026-12-21T17:30:00.000Z",
+      "endTime": "2026-12-21T18:30:00.000Z",
+      "lat": 41.2407,
+      "lon": -96.01385,
+      "type": "Event Cache",
+      "placedBy": "TheBeave",
+      "placedByAccount": "TheBeave",
+      "url": "https://coord.info/GCC18T1",
+      "state": "Nebraska",
+      "city": "Omaha"
     },
     {
       "gcCode": "GCC16WV",
