@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-09T08:24:34.606Z",
+  "updatedAt": "2026-12-11T08:31:26.164Z",
   "events": [
-    {
-      "gcCode": "GCBYPYW",
-      "name": "Diners and Dives #95",
-      "date": "2026-11-10T17:45:00.000Z",
-      "startTime": "2026-11-10T17:45:00.000Z",
-      "endTime": "2026-11-10T19:45:00.000Z",
-      "lat": 40.769617,
-      "lon": -96.690383,
-      "type": "Event Cache",
-      "placedBy": "peteach! and starsharon",
-      "placedByAccount": "peteach!",
-      "url": "https://coord.info/GCBYPYW",
-      "state": "Nebraska",
-      "city": "Lincoln"
-    },
     {
       "gcCode": "GCBZ7XM",
       "name": "breakfast in the tri cities",
