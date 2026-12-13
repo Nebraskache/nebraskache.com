@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:31:26.164Z",
+  "updatedAt": "2026-12-12T08:24:05.381Z",
   "events": [
     {
       "gcCode": "GCBZ7XM",
@@ -165,6 +165,36 @@
       "url": "https://coord.info/GCC18T1",
       "state": "Nebraska",
       "city": "Omaha"
+    },
+    {
+      "gcCode": "GCC1AEE",
+      "name": "Omaholiday Pizza Party",
+      "date": "2026-12-29T18:00:00.000Z",
+      "startTime": "2026-12-29T18:00:00.000Z",
+      "endTime": "2026-12-29T20:30:00.000Z",
+      "lat": 41.141485,
+      "lon": -95.96516,
+      "type": "Event Cache",
+      "placedBy": "LadyCache",
+      "placedByAccount": "LadyCache",
+      "url": "https://coord.info/GCC1AEE",
+      "state": "Nebraska",
+      "city": "Bellevue"
+    },
+    {
+      "gcCode": "GCC1ADX",
+      "name": "Diners and Dives #97",
+      "date": "2027-01-05T17:45:00.000Z",
+      "startTime": "2027-01-05T17:45:00.000Z",
+      "endTime": "2027-01-05T19:45:00.000Z",
+      "lat": 40.810983,
+      "lon": -96.697,
+      "type": "Event Cache",
+      "placedBy": "peteach! and starsharon",
+      "placedByAccount": "peteach!",
+      "url": "https://coord.info/GCC1ADX",
+      "state": "Nebraska",
+      "city": "Lincoln"
     },
     {
       "gcCode": "GCC16WV",
