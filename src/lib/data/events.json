@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-14T08:26:12.371Z",
+  "updatedAt": "2026-12-15T08:23:27.105Z",
   "events": [
-    {
-      "gcCode": "GCBZ7XM",
-      "name": "breakfast in the tri cities",
-      "date": "2026-11-14T09:00:00.000Z",
-      "startTime": "2026-11-14T09:00:00.000Z",
-      "endTime": "2026-11-14T10:00:00.000Z",
-      "lat": 40.893295,
-      "lon": -98.340592,
-      "type": "Event Cache",
-      "placedBy": "UNDERTAKER54ANDWIFE",
-      "placedByAccount": "UNDERTAKER54ANDWIFE",
-      "url": "https://coord.info/GCBZ7XM",
-      "state": "Nebraska",
-      "city": "Grand Island"
-    },
     {
       "gcCode": "GCC0D6H",
       "name": "Diners and Dives #96",
