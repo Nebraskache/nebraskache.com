@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:23:27.105Z",
+  "updatedAt": "2026-12-16T08:24:32.138Z",
   "events": [
     {
       "gcCode": "GCC0D6H",
@@ -180,6 +180,21 @@
       "url": "https://coord.info/GCC16WV",
       "state": "Nebraska",
       "city": "Lincoln"
+    },
+    {
+      "gcCode": "GCC1F4K",
+      "name": "Breakfast in the Tri-Cities Kearney",
+      "date": "2027-01-09T09:00:00.000Z",
+      "startTime": "2027-01-09T09:00:00.000Z",
+      "endTime": "2027-01-09T10:00:00.000Z",
+      "lat": 40.680167,
+      "lon": -99.083917,
+      "type": "Event Cache",
+      "placedBy": "Jerry+Mary",
+      "placedByAccount": "Jerry+Mary",
+      "url": "https://coord.info/GCC1F4K",
+      "state": "Nebraska",
+      "city": "Kearney"
     },
     {
       "gcCode": "GCC14KY",
