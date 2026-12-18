@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:24:32.138Z",
+  "updatedAt": "2026-12-18T08:31:20.894Z",
   "events": [
     {
       "gcCode": "GCC0D6H",
@@ -92,21 +92,6 @@
       "city": "Norfolk"
     },
     {
-      "gcCode": "GCC0ZB1",
-      "name": "Omaha Lunch #89",
-      "date": "2026-12-16T11:30:00.000Z",
-      "startTime": "2026-12-16T11:30:00.000Z",
-      "endTime": "2026-12-16T12:30:00.000Z",
-      "lat": 41.26665,
-      "lon": -96.06845,
-      "type": "Event Cache",
-      "placedBy": "Monty12",
-      "placedByAccount": "Monty12",
-      "url": "https://coord.info/GCC0ZB1",
-      "state": "Nebraska",
-      "city": "Omaha"
-    },
-    {
       "gcCode": "GCC1160",
       "name": "Let's EAT! CLIV (154) - Old Man Winter",
       "date": "2026-12-16T17:45:00.000Z",
@@ -180,6 +165,21 @@
       "url": "https://coord.info/GCC16WV",
       "state": "Nebraska",
       "city": "Lincoln"
+    },
+    {
+      "gcCode": "GCC1HD0",
+      "name": "January GeoBreakfast White Elephant Exchange '27",
+      "date": "2027-01-09T08:00:00.000Z",
+      "startTime": "2027-01-09T08:00:00.000Z",
+      "endTime": "2027-01-09T09:30:00.000Z",
+      "lat": 41.265233,
+      "lon": -96.039317,
+      "type": "Event Cache",
+      "placedBy": "LadyCache",
+      "placedByAccount": "LadyCache",
+      "url": "https://coord.info/GCC1HD0",
+      "state": "Nebraska",
+      "city": "Omaha"
     },
     {
       "gcCode": "GCC1F4K",
