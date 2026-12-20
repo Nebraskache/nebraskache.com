@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:31:20.894Z",
+  "updatedAt": "2026-12-20T08:27:27.960Z",
   "events": [
     {
       "gcCode": "GCC0D6H",
@@ -75,21 +75,6 @@
       "url": "https://coord.info/GCC0DB7",
       "state": "Nebraska",
       "city": "Omaha"
-    },
-    {
-      "gcCode": "GCC0XWB",
-      "name": "Laughs with a Lackey - Norfolk, NE 2026",
-      "date": "2026-12-12T11:30:00.000Z",
-      "startTime": "2026-12-12T11:30:00.000Z",
-      "endTime": "2026-12-12T12:30:00.000Z",
-      "lat": 42.024243,
-      "lon": -97.426892,
-      "type": "Event Cache",
-      "placedBy": "GeoJudt",
-      "placedByAccount": "GeoJudt",
-      "url": "https://coord.info/GCC0XWB",
-      "state": "Nebraska",
-      "city": "Norfolk"
     },
     {
       "gcCode": "GCC1160",
