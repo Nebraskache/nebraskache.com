@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:27:27.960Z",
+  "updatedAt": "2026-12-29T08:26:50.229Z",
   "events": [
     {
       "gcCode": "GCC0D6H",
@@ -32,36 +32,6 @@
       "city": "Lincoln"
     },
     {
-      "gcCode": "GCBZYGJ",
-      "name": "A Post-Caching Dinner",
-      "date": "2026-12-04T19:00:00.000Z",
-      "startTime": "2026-12-04T19:00:00.000Z",
-      "endTime": "2026-12-04T20:00:00.000Z",
-      "lat": 40.812997,
-      "lon": -96.736841,
-      "type": "Event Cache",
-      "placedBy": "57Orion",
-      "placedByAccount": "57Orion",
-      "url": "https://coord.info/GCBZYGJ",
-      "state": "Nebraska",
-      "city": "Lincoln"
-    },
-    {
-      "gcCode": "GCBZYGX",
-      "name": "Quick Cup O' Joe - Omaha Edition",
-      "date": "2026-12-05T08:30:00.000Z",
-      "startTime": "2026-12-05T08:30:00.000Z",
-      "endTime": "2026-12-05T09:00:00.000Z",
-      "lat": 41.241403,
-      "lon": -96.014952,
-      "type": "Event Cache",
-      "placedBy": "57Orion",
-      "placedByAccount": "57Orion",
-      "url": "https://coord.info/GCBZYGX",
-      "state": "Nebraska",
-      "city": "Omaha"
-    },
-    {
       "gcCode": "GCC0DB7",
       "name": "December Geo Breakfast - Ugly Sweater 2026",
       "date": "2026-12-12T08:00:00.000Z",
@@ -75,21 +45,6 @@
       "url": "https://coord.info/GCC0DB7",
       "state": "Nebraska",
       "city": "Omaha"
-    },
-    {
-      "gcCode": "GCC1160",
-      "name": "Let's EAT! CLIV (154) - Old Man Winter",
-      "date": "2026-12-16T17:45:00.000Z",
-      "startTime": "2026-12-16T17:45:00.000Z",
-      "endTime": "2026-12-16T19:45:00.000Z",
-      "lat": 40.7862,
-      "lon": -96.653183,
-      "type": "Event Cache",
-      "placedBy": "LadyGunslinger",
-      "placedByAccount": "LadyGunslinger",
-      "url": "https://coord.info/GCC1160",
-      "state": "Nebraska",
-      "city": "Lincoln"
     },
     {
       "gcCode": "GCC18T1",
