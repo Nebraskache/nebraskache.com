@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:26:50.229Z",
+  "updatedAt": "2026-12-30T08:25:39.471Z",
   "events": [
     {
       "gcCode": "GCC0D6H",
@@ -135,6 +135,21 @@
       "url": "https://coord.info/GCC1F4K",
       "state": "Nebraska",
       "city": "Kearney"
+    },
+    {
+      "gcCode": "GCC1Y4Z",
+      "name": "Let's EAT! - CLV (155) - Happy New Year!",
+      "date": "2027-01-20T17:45:00.000Z",
+      "startTime": "2027-01-20T17:45:00.000Z",
+      "endTime": "2027-01-20T19:45:00.000Z",
+      "lat": 40.7862,
+      "lon": -96.653183,
+      "type": "Event Cache",
+      "placedBy": "LadyGunslinger",
+      "placedByAccount": "LadyGunslinger",
+      "url": "https://coord.info/GCC1Y4Z",
+      "state": "Nebraska",
+      "city": "Lincoln"
     },
     {
       "gcCode": "GCC14KY",
