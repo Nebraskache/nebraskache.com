@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:25:39.471Z",
+  "updatedAt": "2026-12-31T08:28:35.714Z",
   "events": [
     {
       "gcCode": "GCC0D6H",
@@ -135,6 +135,21 @@
       "url": "https://coord.info/GCC1F4K",
       "state": "Nebraska",
       "city": "Kearney"
+    },
+    {
+      "gcCode": "GCC1Z27",
+      "name": "Omaha Lunch #90",
+      "date": "2027-01-13T11:30:00.000Z",
+      "startTime": "2027-01-13T11:30:00.000Z",
+      "endTime": "2027-01-13T12:30:00.000Z",
+      "lat": 41.264033,
+      "lon": -96.10285,
+      "type": "Event Cache",
+      "placedBy": "TheBeave",
+      "placedByAccount": "TheBeave",
+      "url": "https://coord.info/GCC1Z27",
+      "state": "Nebraska",
+      "city": "Omaha"
     },
     {
       "gcCode": "GCC1Y4Z",
